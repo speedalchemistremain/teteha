@@ -1,0 +1,13 @@
+{
+  "version": 2,
+  "installCommand": "npm install --ignore-scripts",
+  "functions": {
+    "api/index.js": {
+      "memory": 128,
+      "maxDuration": 10
+    }
+  },
+  "routes": [
+    { "src": "/(.*)", "dest": "/api/index.js" }
+  ]
+}

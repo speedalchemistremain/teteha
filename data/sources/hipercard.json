@@ -1,0 +1,22 @@
+{
+  "scheme": "hipercard",
+  "brand": "Hipercard",
+  "priorityOver": ["gpn", "diners", "diners-international", "rupay"],
+  "patterns": [
+    {
+      "bin": "^384",
+      "length": [19],
+      "luhn": true,
+      "cvvLength": 3
+    },
+    {
+      "bin": "^60",
+      "length": [16],
+      "luhn": true,
+      "cvvLength": 3
+    }
+  ],
+  "type": "credit",
+  "countries": ["BR"],
+  "unofficial": true
+}

@@ -1,0 +1,15 @@
+{
+  "scheme": "naranja",
+  "brand": "Naranja",
+  "priorityOver": ["gpn", "maestro"],
+  "patterns": [
+    {
+      "bin": "^589562",
+      "length": [16],
+      "luhn": true,
+      "cvvLength": 3
+    }
+  ],
+  "type": "credit",
+  "countries": ["AR"]
+}

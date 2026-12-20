@@ -1,0 +1,15 @@
+{
+  "scheme": "argencard",
+  "brand": "Argencard",
+  "priorityOver": ["mastercard", "maestro", "aura", "gpn"],
+  "patterns": [
+    {
+      "bin": "^501105",
+      "length": [16],
+      "luhn": true,
+      "cvvLength": 3
+    }
+  ],
+  "type": "credit",
+  "countries": ["AR"]
+}

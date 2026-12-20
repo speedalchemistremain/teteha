@@ -1,0 +1,47 @@
+{
+  "name": "creditcard-identifier",
+  "version": "2.1.0",
+  "description": "Credit Card Identifier - Identify card brands by BIN/IIN patterns",
+  "main": "index.js",
+  "files": [
+    "index.js",
+    "creditcard-identifier.js",
+    "data/brands.js",
+    "data/brands.d.ts",
+    "data/brands-detailed.js",
+    "data/brands-detailed.d.ts",
+    "README.md"
+  ],
+  "scripts": {
+    "test": "npm run test-unit",
+    "test-unit": "NODE_ENV=test ./node_modules/.bin/mocha ./test --recursive  --harmony",
+    "coverage": "./node_modules/.bin/istanbul cover ./node_modules/mocha/bin/_mocha -- ./test/ --recursive  --harmony"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/renatovico/bin-cc.git"
+  },
+  "keywords": [
+    "creditcard",
+    "bin",
+    "identifier",
+    "validation",
+    "luhn",
+    "data",
+    "credit-card-data"
+  ],
+  "author": "Renato Viço",
+  "license": "MIT",
+  "bugs": {
+    "url": "https://github.com/renatovico/bin-cc/issues"
+  },
+  "homepage": "https://github.com/renatovico/bin-cc#readme",
+  "devDependencies": {
+    "chai": "^5.1.2",
+    "mocha": "^11.7.5"
+  },
+  "overrides": {
+    "diff": "^9.0.0",
+    "serialize-javascript": "^7.0.5"
+  }
+}

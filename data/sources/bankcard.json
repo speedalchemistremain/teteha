@@ -1,0 +1,21 @@
+{
+  "scheme": "bankcard",
+  "brand": "BankCard",
+  "patterns": [
+    {
+      "bin": "^5610",
+      "length": [16],
+      "luhn": true,
+      "cvvLength": 3
+    },
+    {
+      "bin": "^56022[1-5]",
+      "length": [16],
+      "luhn": true,
+      "cvvLength": 3,
+      "comment": "560221-560225"
+    }
+  ],
+  "type": "credit",
+  "countries": ["GLOBAL"]
+}

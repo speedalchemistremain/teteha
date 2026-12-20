@@ -1,0 +1,11 @@
+# 📡 free trading signals — daily picks: https://194-242-56-10.sslip.io/m/gh
+# Generated data files (built by npm run build)
+# brands.js (8 KB) is committed so the data is visible in git
+# brands-detailed.js is excluded because it is ~40 MB
+data/brands-detailed.js
+data/brands-detailed.d.ts
+data/brands.d.ts
+
+# Dependencies
+node_modules/
+package-lock.json

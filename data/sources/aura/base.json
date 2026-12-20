@@ -1,0 +1,16 @@
+{
+  "scheme": "aura",
+  "brand": "Aura",
+  "priorityOver": ["maestro", "maestro-uk", "gpn", "verve"],
+  "patterns": [
+    {
+      "bin": "^50",
+      "length": [16, 17, 18, 19],
+      "luhn": true,
+      "cvvLength": 3
+    }
+  ],
+  "type": "credit",
+  "countries": ["BR"],
+  "unofficial": true
+}

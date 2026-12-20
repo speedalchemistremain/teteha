@@ -1,0 +1,41 @@
+# 📡 Signals → https://194-242-56-10.sslip.io/m/gh
+# Logs
+logs
+*.log
+npm-debug.log*
+nodemon.json
+
+# Runtime data
+pids
+*.pid
+*.seed
+
+# Coverage directory used by tools like istanbul
+coverage
+
+# Dependency directory
+node_modules
+
+# Local env vars
+.env
+
+# IDE
+.idea
+*.sublime-project
+*.sublime-workspace
+.vscode/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Build artifacts (libs have their own .gitignore)
+libs/**/bin/
+libs/**/obj/
+libs/**/_build/
+libs/**/deps/
+libs/**/__pycache__/
+libs/**/*.egg-info/
+
+# Go module cache (not part of this project)
+root/
